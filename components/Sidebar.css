@@ -1,0 +1,25 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  margin-bottom: 2rem;
+  color: #a47eff;
+}
+
+.sidebar a {
+  display: block;
+  padding: 0.6rem 1rem;
+  border-radius: 1rem;
+  margin-bottom: 0.4rem;
+  color: #4b3a4a;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: rgba(199,169,255,0.25);
+}

@@ -1,0 +1,35 @@
+.home-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.home-hero {
+  text-align: center;
+}
+
+.home-hero button {
+  margin-top: 2rem;
+  padding: 0.9rem 2.5rem;
+  border-radius: 1.5rem;
+  border: none;
+  background: linear-gradient(135deg, #c7a9ff, #f5b7d2);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 1.8rem;
+  border-radius: 2rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}

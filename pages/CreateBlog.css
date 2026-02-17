@@ -1,0 +1,51 @@
+.create-blog {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.create-blog h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #4b3a4a;
+}
+
+.create-blog form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.create-blog input {
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.create-blog textarea {
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid #ddd;
+  min-height: 220px;
+  resize: vertical;
+  font-size: 1rem;
+}
+
+.create-blog button {
+  align-self: center;
+  padding: 0.7rem 2rem;
+  border-radius: 1rem;
+  border: none;
+  background: linear-gradient(135deg, #c7a9ff, #f5b7d2);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.create-blog button:hover {
+  opacity: 0.9;
+}

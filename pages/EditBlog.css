@@ -1,0 +1,40 @@
+.edit-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.edit-card {
+  max-width: 780px;
+}
+
+.edit-subtext {
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  color: #7a6a7a;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.edit-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  color: #6e5b6e;
+  gap: 0.5rem;
+}
+
+.edit-form textarea {
+  min-height: 260px;
+  resize: vertical;
+}
+
+.edit-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}

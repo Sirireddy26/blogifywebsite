@@ -1,0 +1,44 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f7f2f8,
+    #fdfbfb,
+    #f3eefc
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+/* dreamy blobs */
+.layout::before,
+.layout::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.layout::before {
+  background: #c7a9ff;
+  top: -150px;
+  left: -150px;
+}
+
+.layout::after {
+  background: #f5b7d2;
+  bottom: -180px;
+  right: -180px;
+}
+
+.content {
+  flex: 1;
+  padding: 3.5rem 4.5rem;
+  position: relative;
+  z-index: 1;
+}

@@ -1,0 +1,18 @@
+.static-page {
+  max-width: 700px;
+  margin: 3rem auto;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.static-page h1 {
+  margin-bottom: 1rem;
+}
+
+.static-page p {
+  font-size: 1rem;
+  color: #6e5b6e;
+  line-height: 1.7;
+}

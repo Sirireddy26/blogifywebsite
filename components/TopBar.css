@@ -1,0 +1,11 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 1rem;
+}
